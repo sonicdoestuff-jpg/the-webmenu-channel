@@ -21,7 +21,7 @@ A lightweight, self-hosted web utility launcher for unmodded **Nintendo Switch**
 
 * **Windows PC** connected to the same Wi-Fi network as your Nintendo Switch.
 * **Python 3** installed and added to your system PATH.
-* *(Optional)* `PFSquareSansPro-Medium.ttf` and `PFSquareSansPro-Bold.ttf` placed inside a `/fonts` folder for the custom header typography.
+* *(Included)* `PFSquareSansPro-Medium.ttf` and `PFSquareSansPro-Bold.ttf` placed inside a `/fonts` folder for the custom header typography.
 
 ---
 
@@ -37,7 +37,7 @@ A lightweight, self-hosted web utility launcher for unmodded **Nintendo Switch**
 2. Select your Wi-Fi network and choose **Change Settings**.
 3. Ensure **DNS Settings** is set to **Automatic**.
 4. Scroll down to **Proxy Settings** and set it to **On**:
-   * **Server:** Your PC's local IPv4 address (e.g., `192.168.1.X`)
+   * **Server:** Your PC's local IPv4 address (e.g., `XXX.XXX.X.X`)
    * **Port:** `8080`
 5. Save your settings and select **Connect to This Network**.
 6. When the *"Registration is required to use this network"* prompt appears, select **Next** to launch **the webmenu channel**.
